@@ -1,0 +1,6 @@
+@GiamSat_CanhBao_HostAddress = http://localhost:5263
+
+GET {{GiamSat_CanhBao_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
